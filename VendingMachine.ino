@@ -14,8 +14,6 @@ const int pinSenzorIR[4]={40,41,42,43};
 const int pinPiezo=A0; 
 const int pinReleu=6; 
 const int pinBuzzer=8; 
-
-// Variabile globale
 float productPrice[4]={1.5 , 1 , 2 , 1.5};
 
 int impulsCount=0; 
